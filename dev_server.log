@@ -1,0 +1,12 @@
+
+> drama-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+- Environments: .env.local
+✓ Ready in 1629ms
+
+ GET /admin 200 in 892ms (next.js: 459ms, application-code: 433ms)
+[?25h
